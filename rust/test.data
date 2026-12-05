@@ -1,0 +1,5 @@
+HPUT ht k1 100
+FPUSH ab 2
+FPUSH ab asg
+FPUSH ab 123
+LOADBIN abc F ab.txt
